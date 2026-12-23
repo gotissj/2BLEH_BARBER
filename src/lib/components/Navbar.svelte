@@ -32,7 +32,7 @@
 			{#if user}
 				<li>
 					{#if user.role === 'admin'}
-						<a href={resolve('/admin/barberos')} class="font-bold">Barberos</a>
+						<a href={resolve('/admin/barberos')} class="font-bold">Panel</a>
 					{:else if user.role === 'barbero'}
 						<a href={resolve('/barbero/agenda')} class="font-bold">Agenda</a>
 					{:else}
